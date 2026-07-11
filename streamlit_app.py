@@ -274,21 +274,87 @@ if uploaded_file and job_description and st.button("ATS Match Score"):
 
     result = answer_question(
         f"""
-        Compare the resume with this job description:
+         You are an ATS Resume Evaluation Expert.
+
+         Compare the resume with the following Job Description:
 
         {job_description}
 
-        Give:
-        1. ATS Score out of 100
-        2. Missing Skills
-        3. Strengths
-        4. Recommendations
+        Instructions:
+        - Calculate ATS Match Score based on keyword match, skills, education, projects and experience.
+        - Do NOT randomly reduce the score.
+        - If the resume contains most required skills, give a score between 70-90.
+        - If it partially matches, give 50-70.
+        - If it barely matches, give below 50.
+
+        Return EXACTLY in this format:
+        Provide a brief explanation (2-3 lines) for the score.
+
+        # ✅ Strengths
+
+        - Strength 1
+        - Strength 2
+        - Strength 3
+
+        # ❌ Missing Skills
+
+        - Missing Skill 1
+        - Missing Skill 2
+        - Missing Skill 3
+
+        # 💡 Recommendations
+
+        - Recommendation 1
+        - Recommendation 2
+        - Recommendation 3
+
+        Rules:
+        - Use only the information present in the resume.
+        - Keep the response concise and professional.
+        - Do not add unnecessary paragraphs.
+        - Format everything using Markdown headings and bullet points.
+        
         """,
         vector_store
-    )
+   )
+    keyword_result = answer_question(
+       f"""
+         Compare the uploaded resume with this Job Description.
+
+         Job Description:
+         {job_description}
+ 
+         Return ONLY this format.
+
+         Matched Keywords:
+        - keyword1
+        - keyword2
+        - keyword3
+
+        Missing Keywords:
+        - keyword1
+        - keyword2
+        - keyword3
+
+        Only compare technical skills and important job keywords.
+   """,
+    vector_store
+)
+    import re
 
     st.subheader("📊 ATS Analysis")
-    st.success(result)
+
+    match = re.search(r'(\d{1,3})/100', result)
+
+    if match:
+       score = int(match.group(1))
+    else:
+       score = 0
+
+    st.metric("🎯 ATS Score", f"{score}/100")
+    st.progress(score / 100)
+
+    st.markdown(result)
 query = st.chat_input(
     "Ask a question about the resume..."
 )
