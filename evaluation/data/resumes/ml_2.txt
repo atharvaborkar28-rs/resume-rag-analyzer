@@ -1,0 +1,4 @@
+Ananya Rao - ML Engineer
+3 years at DocuScan. Fine-tuned transformer models (BERT, DistilBERT) in PyTorch for invoice classification, reaching 94% F1. Built and deployed a FastAPI inference service in Docker on AWS and added MLflow for experiment tracking. Cut inference cost by 40% with quantization and batching. Built a RAG prototype with FAISS for internal document search.
+Education: M.Tech Artificial Intelligence.
+Skills: Python, PyTorch, Hugging Face, FastAPI, Docker, AWS, MLflow, Git.

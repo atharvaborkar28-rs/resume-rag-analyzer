@@ -1,0 +1,6 @@
+job,resume,human_rank,ats,semantic
+data_engineer,de_3.txt,1.0,85.0,43.77
+data_engineer,de_1.txt,2.0,75.0,29.32
+data_engineer,de_5.txt,3.0,60.0,50.14
+data_engineer,de_4.txt,4.0,40.0,9.81
+data_engineer,de_2.txt,5.0,50.0,60.98

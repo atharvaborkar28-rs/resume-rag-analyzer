@@ -1,0 +1,5 @@
+Rohan Mehta
+Objective: Seeking a challenging role in data.
+Skills: SQL, Python, R, pandas, NumPy, Power BI, Tableau, Excel, Looker, Spark, Hadoop, Kafka, Airflow, TensorFlow, PyTorch, NLP, machine learning, deep learning, statistics, A/B testing, KPI tracking, stakeholder management, cloud, AWS, Azure, GCP, ETL, dashboards, analytics.
+Experience: Data intern, 2 months.
+Education: B.Sc Computer Science.

@@ -1,0 +1,3 @@
+Rajesh Khanna - Senior Backend Engineer
+8 years designing Java and Python microservices that handle 20M requests per day on AWS, using Docker and Kubernetes. Led a team of 6 and ran strong Git and CI/CD practices. Built a small recommendation widget with scikit-learn (logistic regression) in 2023. Completed a Coursera deep learning specialization.
+Education: B.E. Computer Science.

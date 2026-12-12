@@ -1,0 +1,5 @@
+Karan Joshi - Recent Graduate
+Education: B.Tech Computer Science, 2025.
+Projects: (1) Retail sales dashboard in Power BI on 1M rows of public data, with SQL (MySQL) transformations. (2) Customer churn analysis with Python (pandas, scikit-learn), presented as a 10-page report. (3) A/B test simulation analysing conversion rates with hypothesis tests.
+Internship: 3 months as data analysis intern at a startup; cleaned survey data in Excel and shared weekly summaries.
+Skills: SQL, Python, Power BI, statistics.

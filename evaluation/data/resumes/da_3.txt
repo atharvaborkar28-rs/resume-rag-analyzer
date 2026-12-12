@@ -1,0 +1,4 @@
+Priya Nair - Data Analyst
+2.5 years at ShopKart (e-commerce). Wrote SQL against a Redshift warehouse (joins, window functions) to build weekly merchandising KPIs. Built 6 Power BI dashboards used by category managers, cutting manual reporting by 10 hours a week. Cleaned and analysed order data with Python (pandas). Ran an A/B test on product page layout that raised conversion by 3.1%. Presented monthly findings to non-technical managers.
+Education: B.Tech Information Technology.
+Skills: SQL, Python, pandas, Power BI, A/B testing, statistics.

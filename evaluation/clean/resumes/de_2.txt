@@ -1,0 +1,5 @@
+Nikhil Verma
+Objective: Looking for an opportunity to grow in data.
+Skills: SQL, Python, Java, Scala, Airflow, Spark, Kafka, Hadoop, Hive, dbt, Snowflake, BigQuery, Redshift, AWS, Azure, GCP, Docker, Kubernetes, Git, CI/CD, ETL, ELT, data modelling, data warehouse, data lake, streaming, machine learning, Tableau, Power BI.
+Experience: Data trainee, 1 month.
+Education: B.Sc Computer Science.

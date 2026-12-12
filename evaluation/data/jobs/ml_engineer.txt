@@ -1,0 +1,5 @@
+Machine Learning Engineer - Document AI
+We are building models that classify and extract information from customer documents. You will train and evaluate NLP models, put them into production behind APIs, and monitor them.
+Required: 2+ years building ML systems; Python; PyTorch or TensorFlow; NLP (transformers, text classification); model evaluation; REST APIs (FastAPI or Flask); Git and Docker.
+Preferred: MLOps tools (MLflow), cloud deployment (AWS or GCP), vector search or RAG, experience reducing inference cost.
+Education: Bachelor's or Master's in computer science, AI or a related field.

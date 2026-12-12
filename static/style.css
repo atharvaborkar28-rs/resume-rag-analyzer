@@ -1,0 +1,9 @@
+body {
+    font-family: Inter, Arial, sans-serif;
+}
+
+.resume-card {
+    padding: 1rem;
+    border-radius: 14px;
+    margin-bottom: 0.75rem;
+}

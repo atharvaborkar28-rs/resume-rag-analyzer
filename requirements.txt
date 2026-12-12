@@ -1,10 +1,12 @@
-streamlit
+streamlit==1.38.0
 google-generativeai
-python-dotenv
 pypdf
-langchain
-langchain-community
 langchain-text-splitters
+langchain-community
 sentence-transformers
 faiss-cpu
-torch
+python-dotenv
+numpy
+reportlab
+pytest
+langchain-huggingface

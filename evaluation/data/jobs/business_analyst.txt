@@ -1,0 +1,5 @@
+Business Analyst - Digital Banking
+You will work with product and engineering teams to turn business needs into clear requirements. You will analyse process data, write user stories and acceptance criteria, and track delivery.
+Required: 2+ years as a business analyst or similar; requirements gathering and documentation (BRD, user stories); stakeholder management; SQL or Excel for analysis; process mapping; Jira.
+Preferred: banking or fintech domain knowledge, Agile/Scrum certification, UAT coordination, Power BI.
+Education: Bachelor's degree.

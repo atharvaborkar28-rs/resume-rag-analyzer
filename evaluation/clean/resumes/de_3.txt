@@ -1,0 +1,3 @@
+Tanya Fernandes - Data Engineer
+3 years at CartWheel (e-commerce). Built and scheduled 35 Airflow DAGs that load orders and clickstream data into BigQuery; processed 200 GB per day with Spark on Dataproc. Modelled marts with dbt and added data quality tests, cutting broken dashboards by half. Set up CI/CD for pipeline code with GitHub Actions. Python and SQL daily; on call for pipeline failures.
+Education: B.Tech Computer Science.

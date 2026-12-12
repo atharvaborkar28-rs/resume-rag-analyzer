@@ -1,0 +1,5 @@
+Data Analyst - Retail Analytics Team
+We are hiring a Data Analyst to support merchandising and supply-chain decisions. You will pull data with SQL, clean and analyse it in Python (pandas) or Excel, build dashboards in Power BI or Tableau, and present insights to non-technical managers.
+Required: 1-3 years in an analytics role; strong SQL; Python (pandas) or equivalent; dashboard building; KPI definition and tracking; clear written and verbal communication.
+Preferred: A/B testing, basic statistics, experience with retail or e-commerce data, familiarity with a cloud data warehouse.
+Education: Bachelor's degree in a quantitative field.

@@ -1,0 +1,3 @@
+Sandeep Rao - ETL Developer
+4 years at TransFreight Systems. Designed and ran nightly ETL jobs in SSIS and Azure Data Factory that load shipment data from SQL Server and REST APIs into an Azure Synapse warehouse (about 40 GB per day). Wrote Python scripts for validation and automated reconciliation checks; reduced failed loads by 60% with retry logic and alerts. Built star-schema models for finance and operations reporting. Version-controlled all pipelines in Git with peer review.
+Education: B.E. Information Technology.

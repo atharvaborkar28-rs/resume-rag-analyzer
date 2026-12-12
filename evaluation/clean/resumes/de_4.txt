@@ -1,0 +1,3 @@
+Anil Deshpande - Senior Java Developer
+9 years building backend services in Java and Spring for banking clients. Led a team of 8, designed REST APIs that handle 5M requests per day, and improved release speed with Jenkins pipelines. Strong Git and code review practices. Uses basic SQL for service databases.
+Education: B.E. Computer Engineering.

@@ -1,0 +1,3 @@
+Meera Iyer - Business Intelligence Associate
+2 years at Northwind Foods. Query the company data warehouse in PostgreSQL daily and build Looker dashboards that track sales and inventory metrics for regional managers. Automate data cleaning scripts in Python. Define and monitor ten performance indicators with finance and supply chain teams. Explain trends to leadership in weekly reviews.
+Education: B.Com with a diploma in data analytics.

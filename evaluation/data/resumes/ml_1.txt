@@ -1,0 +1,4 @@
+Vikram Desai
+Skills: Python, Java, C++, PyTorch, TensorFlow, Keras, scikit-learn, NLP, transformers, BERT, GPT, LLM, RAG, FAISS, FastAPI, Flask, Docker, Kubernetes, AWS, GCP, Azure, MLflow, Airflow, Spark, Hadoop, SQL, computer vision, reinforcement learning, MLOps, deep learning.
+Experience: Machine learning trainee, 1 month.
+Education: B.E. Electronics.

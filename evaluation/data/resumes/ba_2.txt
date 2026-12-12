@@ -1,0 +1,5 @@
+Tanvi Shah - MBA Graduate (Operations and Analytics, 2025)
+Capstone: documented requirements and user stories for a loan-approval app prototype for a bank partner, mapped as-is and to-be processes, and presented to a faculty panel.
+Internship: 3 months as business analyst intern at an insurance firm; wrote 15 user stories in Jira and analysed claims data in Excel.
+Certification: Agile fundamentals.
+Skills: Excel, SQL (basic), Jira, process mapping, Power BI.

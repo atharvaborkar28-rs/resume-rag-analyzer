@@ -1,0 +1,5 @@
+Data Engineer - Logistics Platform
+We are hiring a Data Engineer to build and maintain the pipelines that feed our analytics and reporting. You will move data from operational systems into a cloud data warehouse, schedule and monitor the jobs, and keep the data accurate.
+Required: 2+ years building data pipelines; strong SQL; Python; workflow orchestration (Airflow or an equivalent tool); a cloud data warehouse (BigQuery, Redshift, Snowflake or similar); data modelling; Git.
+Preferred: Spark, dbt, CI/CD for data jobs, data quality testing, experience with streaming data.
+Education: Bachelor's degree in computer science or a related field.

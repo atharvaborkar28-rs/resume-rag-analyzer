@@ -1,0 +1,5 @@
+Pooja Sharma - Recent Graduate
+Education: B.Tech Computer Science, 2025.
+Projects: (1) Daily weather data pipeline in Airflow (Docker) that loads API data into PostgreSQL with data quality checks. (2) Bike-sharing analytics pipeline with Python and SQL loading into BigQuery, modelled with dbt. (3) Kafka producer and consumer demo for streaming events.
+Internship: 4 months as data engineering intern; maintained 5 Airflow jobs and wrote SQL tests.
+Skills: Python, SQL, Airflow, dbt, BigQuery, Docker, Git.

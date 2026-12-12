@@ -1,0 +1,3 @@
+Neha Kapoor - Business Analyst
+3 years at SwiftPay (fintech). Gathered requirements from product, risk and operations teams and wrote BRDs and 80+ user stories with acceptance criteria in Jira. Mapped onboarding processes in Visio, reducing steps from 9 to 6. Coordinated UAT for 4 releases and managed stakeholders across 3 teams. Analysed funnel data with SQL and Excel. Certified Scrum Product Owner.
+Education: MBA (Finance).

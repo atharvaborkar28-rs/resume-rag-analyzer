@@ -1,0 +1,5 @@
+Aditya Kulkarni - Recent Graduate
+Education: B.Tech Computer Science, 2025.
+Projects: Fine-tuned DistilBERT on a public news dataset (92% accuracy) and served it with a FastAPI app in Docker. Built a PDF question-answering app with LangChain and FAISS. Kaggle top 15% in a text classification competition.
+Internship: 4 months as ML intern; built data pipelines and evaluation scripts.
+Skills: Python, PyTorch, Hugging Face, FastAPI, Docker, Git.

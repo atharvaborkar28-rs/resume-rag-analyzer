@@ -1,0 +1,6 @@
+Asha Rao - Data Analyst
+Experience: 2 years as a Data Analyst. Wrote SQL queries on 5M-row tables to track weekly KPIs, built Power BI
+dashboards used by the sales team, and cleaned data with Python and pandas. Presented findings to
+non-technical managers every month and ran an A/B test that raised conversion by 4%.
+Education: B.E. in Artificial Intelligence and Data Science.
+Skills: SQL, Python, pandas, Power BI, statistics, A/B testing.

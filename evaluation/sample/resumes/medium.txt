@@ -1,0 +1,5 @@
+Ravi Kumar - Business Associate
+Experience: 1 year in operations. Maintained Excel reports, wrote basic SQL queries to pull order data, and
+completed an online Python course. Helped prepare weekly summaries for the team.
+Education: B.Com.
+Skills: Excel, SQL (basic), Python (beginner).
