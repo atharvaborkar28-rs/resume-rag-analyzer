@@ -20,6 +20,24 @@ Built with **Streamlit, LangChain, FAISS, Hugging Face embeddings (all-MiniLM-L6
 |---|---|---|
 | ![Dashboard](docs/screenshots/dashboard.png) | ![Skills](docs/screenshots/skills.png) | ![Chat](docs/screenshots/chat.png) |
 
+## Evaluation
+
+I measured how often the app orders a pair of resumes the same way a person would. For each job description I ranked 5 synthetic resumes by hand and counted the share of pairs the app puts in the same order. 50% is a coin flip.
+
+**How the labels were made.** The resumes are fictional. They cover typical cases: a strong match, a junior with relevant projects, an experienced person from another field, a resume that words the same skills differently, and a resume that only lists keywords. I ranked them with a written rubric: (1) real, demonstrated experience in the role's skills comes first, with numbers above vague claims; (2) then a junior whose projects or internship match the requirements; (3) then an experienced person from another field; (4) a bare keyword list with no supporting evidence comes last. The labels were refined during development, and for the last set they were drafted with AI assistance and reviewed by me, so they are not an independent blind ranking.
+
+| Set | Resumes | Pairs | Combined (80/20) | ATS only | Semantic only |
+|---|---|---|---|---|---|
+| Development: Data Analyst, Business Analyst, ML Engineer | 15 | 30 | 93% | 90% | 63% |
+| Fresh test: Data Engineer (no tuning on it) | 5 | 10 | 90% | 90% | 40% |
+
+- The Gemini-based ATS score does most of the work. The embedding-based semantic score is weak on its own, so it has a 20% weight and acts mainly as a tie-breaker.
+- The weights and the prompt were tuned on the development set only. A prompt rule meant to discount skills listed without evidence made no difference and was removed.
+- The samples are small. Ten pairs support "indicative", not "conclusive": the plausible range for 9 of 10 is roughly 70% to 100%.
+- **Known failure:** a resume that only lists the right keywords can outrank an experienced candidate from a different field. It happened in 3 of the 4 roles tested (Data Analyst, Business Analyst, Data Engineer). The skill-gap table shows resume evidence per requirement, so a reviewer can spot such a resume.
+
+Raw scores are in `evaluation/results_dev` and `evaluation/results_clean`. To reproduce, run `python evaluation/run_eval.py` (development set) or `python evaluation/run_eval.py --data evaluation/clean`, then `python evaluation/per_job.py`. ATS scores come from Gemini, so a re-run can differ by a few points.
+
 ## How it works
 
 ```
@@ -28,12 +46,12 @@ PDF resumes ──► text extraction ──► chunking ──► embeddings �
 Job description ────────────────────────┼──► Gemini analysis (ATS score, skill gap, advice)
                                         └──► semantic matching (MiniLM)
                                                    │
-                              overall = 0.6 × ATS + 0.4 × semantic ──► ranking ──► results, chat, PDF
+                              overall = 0.8 × ATS + 0.2 × semantic ──► ranking ──► results, chat, PDF
 ```
 
 ### Scoring
 
-**Overall score = 60% ATS + 40% semantic.** The weights are set in `config.py`.
+**Overall score = 80% ATS + 20% semantic.** The weights are set in `config.py` and were chosen after testing (see Evaluation).
 
 - **ATS score (0–100):** Gemini compares each resume with the job description and scores it with a fixed rubric: 50 points for required skills demonstrated, 25 for relevance of experience and projects, 15 for education fit and 10 for preferred skills. Temperature is 0 and results are cached, so the same resume and job description give the same score. Requirements with alternatives (such as "Power BI or Tableau") count as met if one is shown.
 - **Semantic score (0–100):** the job description and each resume are split into chunks and embedded. For every job description chunk, the best-matching resume chunk is found by cosine similarity, and these are averaged. The result is rescaled from a calibrated range (about 0.20 to 0.75 raw similarity) to 0–100. Chunking avoids the 256-token limit of MiniLM, which would otherwise ignore most of a long document.
@@ -98,6 +116,7 @@ pytest
 
 - **Decision support only.** Scores come from an AI model and an embedding model. They should help a person review candidates and never replace a human decision. Resumes can contain unfair signals, and names are not used for scoring.
 - **ATS scores come from an LLM.** Temperature 0 and caching make them repeatable, but close scores (a few points apart) should not be read as a real difference.
+- **Keyword-stuffed resumes can rank too high.** A resume that only lists the right skills can outrank an experienced candidate from a different field (see Evaluation).
 - **The semantic score is coarse.** It separates relevant from unrelated resumes well, but only weakly separates strong candidates from each other. Its range was calibrated on a handful of sample resumes, not a labelled dataset.
 - **Scanned PDFs are not supported.** There is no OCR, so image-only resumes are rejected.
 - **Names in non-Latin scripts do not appear in the PDF report.**
@@ -108,6 +127,8 @@ pytest
 - [x] Login, upload, job analysis, ranking, skill gap, improvements
 - [x] RAG chat with per-candidate retrieval
 - [x] PDF report and CSV export
-- [ ] Screening history saved per user
-- [ ] Evaluation against hand-labelled resumes to tune the score weights
+- [x] Screening history saved per user
+- [x] Evaluation on hand-ranked resumes (see Evaluation)
 - [ ] OCR for scanned resumes
+- [ ] Experience-aware scoring: flag candidates below the stated minimum experience (needs its own labelled test)
+- [ ] A check that discounts skills listed without supporting work
