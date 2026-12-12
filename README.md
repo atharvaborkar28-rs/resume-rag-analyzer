@@ -1,5 +1,7 @@
 # Resume RAG Analyzer
 
+[![tests](https://github.com/atharvaborkar28-rs/resume-rag-analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/atharvaborkar28-rs/resume-rag-analyzer/actions/workflows/tests.yml)
+
 AI-assisted resume screening. Upload 1–5 resumes, paste a job description, and get an explainable ranking, a skill-gap breakdown, improvement suggestions, a chat assistant that answers from each resume, and a downloadable PDF report.
 
 Built with **Streamlit, LangChain, FAISS, Hugging Face embeddings (all-MiniLM-L6-v2) and the Gemini API**.
