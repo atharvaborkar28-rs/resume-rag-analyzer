@@ -30,11 +30,12 @@ I measured how often the app orders a pair of resumes the same way a person woul
 
 | Set | Resumes | Pairs | Combined (80/20) | ATS only | Semantic only |
 |---|---|---|---|---|---|
-| Development: Data Analyst, Business Analyst, ML Engineer | 15 | 30 | 93% | 90% | 63% |
-| Fresh test: Data Engineer (no tuning on it) | 5 | 10 | 90% | 90% | 40% |
+| Development: Data Analyst, Business Analyst, ML Engineer | 15 | 30 | 90% | 92% | 63% |
+| Fresh test: Data Engineer (no tuning on it) | 5 | 10 | 80% | 85% | 40% |
 
 - The Gemini-based ATS score does most of the work. The embedding-based semantic score is weak on its own, so it has a 20% weight and acts mainly as a tie-breaker.
 - The weights and the prompt were tuned on the development set only. A prompt rule meant to discount skills listed without evidence made no difference and was removed.
+- The ATS score comes from an LLM, so it varies a little between runs and model versions. The model is the `gemini-flash-lite-latest` alias, which Google can move to a newer version over time. After I moved from the retired google-generativeai package to google-genai, the same data scored 93% -> 90% (development) and 90% -> 80% (fresh test), one pair each, with the embedding-based numbers unchanged. Read every figure as plus or minus one pair.
 - The samples are small. Ten pairs support "indicative", not "conclusive": the plausible range for 9 of 10 is roughly 70% to 100%.
 - **Known failure:** a resume that only lists the right keywords can outrank an experienced candidate from a different field. It happened in 3 of the 4 roles tested (Data Analyst, Business Analyst, Data Engineer). The skill-gap table shows resume evidence per requirement, so a reviewer can spot such a resume.
 

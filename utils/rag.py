@@ -1,4 +1,4 @@
-import google.generativeai as genai
+from utils import genai_compat as genai
 
 from config import GOOGLE_API_KEY, MODEL_NAME
 
